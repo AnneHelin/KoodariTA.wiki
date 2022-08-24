@@ -19,14 +19,12 @@ ShareX | Kuvaruutukaappausten tekeminen ja muokkaminen | [https://getsharex.com/
 Github Dekstop | Graafinen versionhallinta | [https://desktop.github.com/]
 Visual Studio Code | ohjelmistoeditori | [https://code.visualstudio.com/download]
 Git | Versiohallinnan ydintoimminnot | [https://git-scm.com/]
-Python 3.9.13 | Python tulkki ja kehitystyökalut | [https://www.python.org/]
+Python 3.9.13 | Python tulkki ja kehitystyökalut | [https://www.python.org/downloads]
 
 Lisäksi asennettiin selaimia:
 * Google Chrome
 * Mozilla Firefox
 
-![1TaskBarIcon]
-![venv activation]
+## VisualStudio Code
 
-> :buld  Kätevä tapa
-
+Python-sovelluksia rakentaessa kannattaa luoda virtuualiympäristö, jolloin sovelluksell on oma erillinen Python-tulkki ja siihen liittyvät kirjastot. Virtuaaliympäristö luodaan komennolla: `python -m venv venv´
