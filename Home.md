@@ -15,11 +15,18 @@ Koneeseen asennettiin seuraavat sovellukset:
 | Nimi | Käyttötarkoitus | Latauslinkki |
 |---|---|---|
 Draw.io dekstop | ICT-kaavioiden piistäminen | [https://github.com/jgraph/drawio-dekstop/releases]
-ShareX | Kuvaruutukaappausten tekeminen ja muokkaminen | [https://getsharex
-Github Dekstop | Graafinen versionhallinta |
-Visual Studio Code | ohjelmistoeditori |
-Git | Versiohallinnan ydintoimminnot
-Python 3.9.13 | Python tulkki ja kehitystyökalut |
+ShareX | Kuvaruutukaappausten tekeminen ja muokkaminen | [https://getsharex.com/download]
+Github Dekstop | Graafinen versionhallinta | [https://desktop.github.com/]
+Visual Studio Code | ohjelmistoeditori | [https://code.visualstudio.com/download]
+Git | Versiohallinnan ydintoimminnot | [https://git-scm.com/]
+Python 3.9.13 | Python tulkki ja kehitystyökalut | [https://www.python.org/]
 
 Lisäksi asennettiin selaimia:
+* Google Chrome
+* Mozilla Firefox
+
+![1TaskBarIcon]
+![venv activation]
+
+> :buld  Kätevä tapa
 
