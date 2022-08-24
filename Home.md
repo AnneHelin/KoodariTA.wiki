@@ -15,7 +15,7 @@ Koneeseen asennettiin seuraavat sovellukset:
 | Nimi | Käyttötarkoitus | Latauslinkki |
 |---|---|---|
 Draw.io dekstop | ICT-kaavioiden piistäminen | [https://github.com/jgraph/drawio-dekstop/releases]
-ShareX | Kuvaruutukaappausten tekeminen ja muokkaminen | 
+ShareX | Kuvaruutukaappausten tekeminen ja muokkaminen | [https://getsharex
 Github Dekstop | Graafinen versionhallinta |
 Visual Studio Code | ohjelmistoeditori |
 Git | Versiohallinnan ydintoimminnot
