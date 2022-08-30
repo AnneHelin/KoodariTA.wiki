@@ -54,5 +54,39 @@ def nameLength(name):
 
 # Calculate name lenght
 length = nameLength(firstName)
-print(firstName, 'snanssa on', length, 'kirjainta')
+print(firstName, 'sanassa on', length, 'kirjainta')
+
+# Tietovarastot
+
+## Linkin vanhoihin repositoreihin
+
+| Asiakokonaisuus | Repositorio |
+|---|---|
+kehitysympäristön asentaminen | [https://github.com/Raision-seudun-koulutuskuntayhtyma/VSCode-Python](https://github.com/Raision-seudun-koulutuskuntayhtyma/VSCode-Python)https://github.com/Raision-seudun-koulutuskuntayhtyma/VSCode-Python
+PyQt5 käyttöliittymät | https://github.com/TiViOpetus/QtUIharjoituksia
+Varastonhallintaohjeman suunnittelu | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta)
+Varastohallintaohjelman työkalut | Warehousetools [https://github.com/Raision-seudun-koulutuskuntayhtyma/warehousetools](https://github.com/Raision-seudun-koulutuskuntayhtyma/warehousetools)
+Konsollisovellus ja testaus | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/wiki](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/wiki)
+
+
+
+## Powershell-skriptien salliminen
+
+Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennetuja skriptejä, hänen on annettava `Set-ExcecutionPolicy -ExecutionPolicuy RemoteSigned
+`
+'''
+# SOVELLUKSEN PÄÄOHJELMA
+
+# Kirjastojen ja modulien lataus
+from calendar import c
+import datetime
+from inspect 
+
+# Luokka-määritykset
+
+class Person():
+    """dostring for Classname"""
+    def __init__(self, firstname, lastname):
+        self.firstname = firstname'
+'''
 
