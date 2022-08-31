@@ -89,7 +89,9 @@ class Person():
     def __init__(self, firstname, lastname):
         self.firstname = firstname'
 '''
-# PostgreSQl
+# PostgreSQL
+
+
 Asennushakemisto: C:\Program Files\PostgreSQL\14
 Datahakemisto:C:\Program Files\PostgreSQL\14\data
 Pääkäyttäjä: 'postgre, salasana Q2werty
