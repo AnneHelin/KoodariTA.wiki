@@ -111,3 +111,10 @@ pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\14\pgAdmin 4
 Stack Builder Installation Directory: C:\Program Files\PostgreSQL\14
 Installation Log: C:\Users\AnneH\AppData\Local\Temp\install-postgresql.log
 '''
+## Laajennukset
+* .net-tietokantaajuri: 'C:\Program Files (x86)\PostgreSQL\Npgsql'
+* PGAgent: Windows-käyttäjätunnus 'postgres' ja salasana 'Q2werty'
+* JDBC-ajuri 'C:\Program File
+* PGBouncer-hakemisto:'C:\Program Files (x86)\PostgreSQL\pgJDBC'
+* ODCB : 'C:\Program Files\PostgreSQL\psqlODBC'
+* apace-port:  
